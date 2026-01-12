@@ -1,0 +1,9 @@
+{
+  "features": [
+    "area",
+    "bedrooms",
+    "bathrooms",
+    "age"
+  ],
+  "target": "price"
+}
